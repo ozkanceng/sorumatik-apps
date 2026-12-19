@@ -182,16 +182,19 @@
       border-radius: 10px;
       transition: opacity 0.15s ease;
     }
+    .store-icon {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      display: block;
+    }
     .store-btn:hover { opacity: 0.9; }
-    .btn-ios {
+    .btn-ios,
+    .btn-android {
       background: #f8fafc;
       color: #0f172a;
     }
-    .btn-android {
-      background: rgba(16, 185, 129, 0.16);
-      color: #34d399;
-      border: 1px solid rgba(52, 211, 153, 0.35);
-    }
+    .btn-disabled:hover { opacity: 0.7; }
     .btn-disabled {
       background: rgba(255, 255, 255, 0.05);
       color: var(--muted);
@@ -209,6 +212,14 @@
   </style>
 </head>
 <body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="icon-apple" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"/>
+    </symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M3.609 1.814L13.792 12 3.61 22.186a1.99 1.99 0 0 1-.61-1.437V3.25c0-.544.219-1.064.609-1.436zM15.207 13.414l2.747 2.747-12.14 6.95c-.35.2-.737.289-1.116.265l10.509-9.962zM20.382 10.586l-1.945 1.113-2.523-2.523 2.523-2.523 1.945 1.113c.823.471.823 1.65 0 2.12l.001.7zm-5.175-2.001L4.698.623c.379-.024.766.065 1.116.265l12.14 6.95-2.747 2.747z"/>
+    </symbol>
+  </svg>
   <div class="container">
     <div class="top-bar">
       <button class="lang-btn" id="langToggle" type="button">EN / TR</button>
@@ -245,8 +256,8 @@
           </div>
         </div>
         <div class="actions">
-          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id1493017386" target="_blank" rel="noopener">App Store (iOS)</a>
-          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=com.sorumatik" target="_blank" rel="noopener">Google Play (Android)</a>
+          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id1493017386" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-apple"/></svg><span>App Store (iOS)</span></a>
+          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=com.sorumatik" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-play"/></svg><span>Google Play (Android)</span></a>
         </div>
       </article>
 
@@ -263,8 +274,8 @@
           </div>
         </div>
         <div class="actions">
-          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6825694786" target="_blank" rel="noopener">App Store (iOS)</a>
-          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=co.sorumatik.kocluk.planner" target="_blank" rel="noopener">Google Play (Android)</a>
+          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6825694786" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-apple"/></svg><span>App Store (iOS)</span></a>
+          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=co.sorumatik.kocluk.planner" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-play"/></svg><span>Google Play (Android)</span></a>
         </div>
       </article>
 
@@ -281,8 +292,8 @@
           </div>
         </div>
         <div class="actions">
-          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6832604634" target="_blank" rel="noopener">App Store (iOS)</a>
-          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=co.sorumatik.penglide" target="_blank" rel="noopener">Google Play (Android)</a>
+          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6832604634" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-apple"/></svg><span>App Store (iOS)</span></a>
+          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=co.sorumatik.penglide" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-play"/></svg><span>Google Play (Android)</span></a>
         </div>
       </article>
 
@@ -299,8 +310,8 @@
           </div>
         </div>
         <div class="actions">
-          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6818606786" target="_blank" rel="noopener">App Store (iOS)</a>
-          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=co.sorumatik.omr" target="_blank" rel="noopener">Google Play (Android)</a>
+          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6818606786" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-apple"/></svg><span>App Store (iOS)</span></a>
+          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=co.sorumatik.omr" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-play"/></svg><span>Google Play (Android)</span></a>
         </div>
       </article>
 
@@ -317,8 +328,8 @@
           </div>
         </div>
         <div class="actions">
-          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6832547351" target="_blank" rel="noopener">App Store (iOS)</a>
-          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=com.sorumatik.casthop" target="_blank" rel="noopener">Google Play (Android)</a>
+          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6832547351" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-apple"/></svg><span>App Store (iOS)</span></a>
+          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=com.sorumatik.casthop" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-play"/></svg><span>Google Play (Android)</span></a>
         </div>
       </article>
 
@@ -335,8 +346,8 @@
           </div>
         </div>
         <div class="actions">
-          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6827931852" target="_blank" rel="noopener">App Store (iOS)</a>
-          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=com.sorumatik.penpointeripad" target="_blank" rel="noopener">Google Play (Android)</a>
+          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6827931852" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-apple"/></svg><span>App Store (iOS)</span></a>
+          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=com.sorumatik.penpointeripad" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-play"/></svg><span>Google Play (Android)</span></a>
         </div>
       </article>
 
@@ -353,8 +364,8 @@
           </div>
         </div>
         <div class="actions">
-          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6817869888" target="_blank" rel="noopener">App Store (iOS)</a>
-          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=com.kazanim.hatirlatici.kazanim_hatirlatici" target="_blank" rel="noopener">Google Play (Android)</a>
+          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6817869888" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-apple"/></svg><span>App Store (iOS)</span></a>
+          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=com.kazanim.hatirlatici.kazanim_hatirlatici" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-play"/></svg><span>Google Play (Android)</span></a>
         </div>
       </article>
 
@@ -371,8 +382,8 @@
           </div>
         </div>
         <div class="actions">
-          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6764164735" target="_blank" rel="noopener">App Store (iOS)</a>
-          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=com.prayertimes.qiblafinder.app" target="_blank" rel="noopener">Google Play (Android)</a>
+          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6764164735" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-apple"/></svg><span>App Store (iOS)</span></a>
+          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=com.prayertimes.qiblafinder.app" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-play"/></svg><span>Google Play (Android)</span></a>
         </div>
       </article>
 
@@ -389,8 +400,8 @@
           </div>
         </div>
         <div class="actions">
-          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6769305922" target="_blank" rel="noopener">App Store (iOS)</a>
-          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=com.plantai.identifier" target="_blank" rel="noopener">Google Play (Android)</a>
+          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6769305922" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-apple"/></svg><span>App Store (iOS)</span></a>
+          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=com.plantai.identifier" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-play"/></svg><span>Google Play (Android)</span></a>
         </div>
       </article>
 
@@ -407,8 +418,8 @@
           </div>
         </div>
         <div class="actions">
-          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6811705355" target="_blank" rel="noopener">App Store (iOS)</a>
-          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=co.sorumatik.annebebek.hamilelik" target="_blank" rel="noopener">Google Play (Android)</a>
+          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6811705355" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-apple"/></svg><span>App Store (iOS)</span></a>
+          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=co.sorumatik.annebebek.hamilelik" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-play"/></svg><span>Google Play (Android)</span></a>
         </div>
       </article>
 
@@ -425,8 +436,8 @@
           </div>
         </div>
         <div class="actions">
-          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6837976183" target="_blank" rel="noopener">App Store (iOS)</a>
-          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=com.acorntrail.curiousforest" target="_blank" rel="noopener">Google Play (Android)</a>
+          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6837976183" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-apple"/></svg><span>App Store (iOS)</span></a>
+          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=com.acorntrail.curiousforest" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-play"/></svg><span>Google Play (Android)</span></a>
         </div>
       </article>
 
@@ -443,8 +454,8 @@
           </div>
         </div>
         <div class="actions">
-          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6838487989" target="_blank" rel="noopener">App Store (iOS)</a>
-          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=com.pikomat.app" target="_blank" rel="noopener">Google Play (Android)</a>
+          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6838487989" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-apple"/></svg><span>App Store (iOS)</span></a>
+          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=com.pikomat.app" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-play"/></svg><span>Google Play (Android)</span></a>
         </div>
       </article>
 
@@ -461,8 +472,8 @@
           </div>
         </div>
         <div class="actions">
-          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6842427048" target="_blank" rel="noopener">App Store (iOS)</a>
-          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=com.acorntrail.renko" target="_blank" rel="noopener">Google Play (Android)</a>
+          <a class="store-btn btn-ios" href="https://apps.apple.com/app/id6842427048" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-apple"/></svg><span>App Store (iOS)</span></a>
+          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=com.acorntrail.renko" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-play"/></svg><span>Google Play (Android)</span></a>
         </div>
       </article>
 
@@ -479,8 +490,8 @@
           </div>
         </div>
         <div class="actions">
-          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=app.octa.timestables" target="_blank" rel="noopener">Google Play (Android)</a>
-          <span class="store-btn btn-disabled" data-tr="App Store (iOS Çok Yakında)" data-en="App Store (iOS Coming Soon)">App Store (iOS Çok Yakında)</span>
+          <a class="store-btn btn-android" href="https://play.google.com/store/apps/details?id=app.octa.timestables" target="_blank" rel="noopener"><svg class="store-icon" aria-hidden="true"><use href="#icon-play"/></svg><span>Google Play (Android)</span></a>
+          <span class="store-btn btn-disabled"><svg class="store-icon" aria-hidden="true"><use href="#icon-apple"/></svg><span data-tr="App Store (iOS Çok Yakında)" data-en="App Store (iOS Coming Soon)">App Store (iOS Çok Yakında)</span></span>
         </div>
       </article>
     </main>
